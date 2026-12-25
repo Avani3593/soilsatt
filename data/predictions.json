@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:50:09.695083Z",
+  "generated_at": "2026-12-25T13:29:59.760379Z",
   "model": "XGBoost + Richards Equation",
   "ubRMSE": 0.0139,
   "talukas": {
